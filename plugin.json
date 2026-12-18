@@ -1,0 +1,17 @@
+{
+  "name": "dat-time-series-seasonality-forecast",
+  "displayName": "Time-Series Decomposition, Seasonality, and Baseline Forecasting (Phân rã chuỗi thời gian, tính mùa vụ và dự báo cơ sở)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-time-series-seasonality-forecast",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Time-Series Decomposition, Seasonality, and Baseline Forecasting | Phân rã chuỗi thời gian, tính mùa vụ và dự báo cơ sở - Phân rã chuỗi thời gian kinh doanh thành xu hướng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-time-series-seasonality-forecast (Phân rã chuỗi thời gian, tính mùa vụ và dự báo cơ sở) to my current task",
+    "Validate inputs and checklist for dat-time-series-seasonality-forecast"
+  ]
+}
